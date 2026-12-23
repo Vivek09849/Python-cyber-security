@@ -1,0 +1,18 @@
+a = "Saggurthi vivek"
+print(a.upper())
+print(a.lower())
+print(a.capitalize())
+print(a.title())
+print(a.swapcase())
+print(a.replace("Saggurthi vivek", "vivek"))
+print(a.split("g"))
+print(a.strip())
+print(a.startswith("py"))
+print(a.endswith("on"))
+print(a.find("v"))
+print(a.count("v"))
+
+print(a[::-1])
+print(a[-1])
+print(a[-2])
+print(a[9])
